@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Your Name</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-theme="hacker">
+    <div class="utility-bar">
+      <div class="utility-controls">
+        <label class="sr-only" for="theme-select">Theme</label>
+        <select id="theme-select" class="theme-select">
+          <option value="hacker">Programming</option>
+          <option value="casual">Casual</option>
+          <option value="pixel">Pixelated</option>
+        </select>
+        <button
+          id="mute-toggle"
+          class="mute-toggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="Mute audio"
+        >
+          <img
+            id="mute-icon"
+            class="mute-icon"
+            src="assets/ON-removebg-preview.png"
+            alt="Audio on"
+          />
+          <span class="mute-label sr-only">Mute</span>
+        </button>
+      </div>
+      <div class="utility-links" aria-label="Social links">
+        <a class="social-link" href="https://www.linkedin.com/in/bien-jester-tuplano-7b5550375/" target="_blank" rel="noreferrer">
+          <img class="social-icon" src="assets/linked.webp" alt="LinkedIn" />
+          <span class="sr-only">LinkedIn</span>
+        </a>
+        <a class="social-link" href="https://github.com/Exogenic1" target="_blank" rel="noreferrer">
+          <img class="social-icon is-boosted" src="assets/github-removebg-preview.png" alt="GitHub" />
+          <span class="sr-only">GitHub</span>
+        </a>
+        <a class="social-link" href="https://mail.google.com/mail/?view=cm&to=jesientuplano@gmail.com" target="_blank" rel="noopener noreferrer">
+          <img class="social-icon is-boosted" src="assets/gmail-removebg-preview.png" alt="Email" />
+          <span class="sr-only">Email</span>
+        </a>
+      </div>
+    </div>
+    <button id="back-btn" class="back-button hidden" type="button" aria-label="Back to start">
+      &#8592;
+    </button>
+    <div id="start-screen" class="screen start-only" data-include="panels/title.html"></div>
+
+    <main id="site" class="site hidden">
+      <header class="hero">
+        <div class="hero-left">
+          <p class="eyebrow">Hi, I'm BIEN JESTER O. TUPLANO</p>
+          <h2 class="headline">Building web, data, and game experiences.</h2>
+          <p class="lead">
+            Full-stack web projects, data storytelling, and playable systems. Pick a plate to explore.
+          </p>
+        </div>
+        <div class="hero-right">
+          <div class="hero-badge">Available for projects</div>
+        </div>
+      </header>
+
+      <section class="folder-layout" aria-label="Content navigation">
+        <nav class="folder-tabs" aria-label="Sections">
+          <button class="folder-tab is-active" data-tab="projects">Projects</button>
+          <button class="folder-tab" data-tab="skills">Skills</button>
+          <button class="folder-tab" data-tab="about">About</button>
+          <button class="folder-tab" data-tab="contact">Contact</button>
+        </nav>
+        <div class="folder-panel">
+          <section id="projects" class="tab-panel is-active" data-include="panels/projects.html"></section>
+
+          <section id="skills" class="tab-panel" data-include="panels/skills.html"></section>
+
+          <section id="about" class="tab-panel" data-include="panels/about.html"></section>
+
+          <section id="contact" class="tab-panel" data-include="panels/contact.html"></section>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
